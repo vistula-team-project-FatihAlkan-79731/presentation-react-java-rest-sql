@@ -18,8 +18,8 @@ The Git history of this repository shows the individual steps (backend, tests, f
 ## Links
 
 - GitHub repository: https://github.com/vistula-team-project-FatihAlkan-79731/presentation-react-java-rest-sql
-- YouTube recording: _link will be added after upload_
-- PowerPoint (editable, full speaker notes): [presentation.pptx](presentation.pptx)
+- YouTube recording: https://www.youtube.com/watch?v=eOF8da-i9Ks
+- PowerPoint (editable, full speaker notes): [presentation.pptx](presentation.pptx) – https://github.com/vistula-team-project-FatihAlkan-79731/presentation-react-java-rest-sql/blob/main/presentation.pptx
 - PDF (viewing copy): [presentation.pdf](presentation.pdf)
 - Demo application source: [examples/backend](examples/backend) and [examples/frontend](examples/frontend)
 
